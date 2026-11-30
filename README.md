@@ -54,14 +54,14 @@ I also checked the **average percentage laid off** per company.
 
 ## Key Findings
 
-- **Biggest single layoff:** [number] employees ([company])
-- **Companies that laid off 100% of staff:** [short description, e.g. mostly startups]
-- **Company with the most total layoffs:** [company], with [number]
-- **Country with the most layoffs:** [country], with [number]
-- **Date range of the data:** [start date] to [end date]
-- **Year with the most layoffs:** [year], with [number]
-- **Funding stage with the most layoffs:** [stage]
-- **Month with the highest layoffs:** [month]
+- **Biggest single layoff:** 12,000 employees (Google)
+- **Companies that laid off 100% of staff:** 116 records, and about 47% (55) were early-stage startups (Seed, Series A or B). They came from many industries, with Retail, Food and Finance at the top.
+- **Company with the most total layoffs:** Amazon, with 18150
+- **Country with the most layoffs:** United States, with 256559
+- **Date range of the data:** 2020-03-11 to 2023-03-06
+- **Year with the most layoffs:** 2022, with 160661
+- **Funding stage with the most layoffs:** Post-IPO, with the total of 204132
+- **Month with the highest layoffs:** January 2023 with the total of 84714
 
 ## Repository Structure
 ```
