@@ -88,4 +88,4 @@ I also checked the **average percentage laid off** per company.
 Mathematics student, Universiti Teknologi Malaysia (UTM)
 [GitHub](https://github.com/scinxi) | [LinkedIn](https://www.linkedin.com/in/haziqfahmiabdullah)
 
-Based on [Alex The Analyst's Learn SQL Beginner to Advanced in Under 4 Hours](paste-the-video-link-here).
+Based on [Alex The Analyst's Learn SQL Beginner to Advanced in Under 4 Hours](https://youtu.be/OT1RErkfLNQ).
