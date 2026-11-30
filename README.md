@@ -53,7 +53,6 @@ I also checked the **average percentage laid off** per company.
 - Filtered to `ranking <= 5` to get the top 5 companies for every year.
 
 ## Key Findings
-> Fill these in from your own query results.
 
 - **Biggest single layoff:** [number] employees ([company])
 - **Companies that laid off 100% of staff:** [short description, e.g. mostly startups]
