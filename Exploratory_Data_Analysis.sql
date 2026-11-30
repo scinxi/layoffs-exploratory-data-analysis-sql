@@ -82,4 +82,71 @@ from company_year_rank
 where ranking <= 5
 ;
 
+SELECT * FROM layoffs_staging2;
+
+SELECT COUNT(*) FROM layoffs_staging2 WHERE total_laid_off IS NULL;
+SELECT COUNT(*) FROM layoffs_staging2 WHERE total_laid_off = 0;
+
+-- Biggest single layoff
+SELECT company, total_laid_off, `date`
+FROM layoffs_staging2
+ORDER BY total_laid_off DESC
+LIMIT 1;
+
+-- Companies that laid off 100% of staff
+SELECT COUNT(*)
+FROM layoffs_staging2
+WHERE percentage_laid_off = 1;
+
+SELECT stage, COUNT(*)
+FROM layoffs_staging2
+WHERE percentage_laid_off = 1
+GROUP BY stage
+ORDER BY 2 DESC;
+
+SELECT industry, COUNT(*)
+FROM layoffs_staging2
+WHERE percentage_laid_off = 1
+GROUP BY industry
+ORDER BY 2 DESC;
+
+-- Company with the most total layoffs
+SELECT company, SUM(total_laid_off) AS total
+FROM layoffs_staging2
+GROUP BY company
+ORDER BY total DESC
+LIMIT 1;
+
+-- Country with the most layoffs
+SELECT country, SUM(total_laid_off) AS total
+FROM layoffs_staging2
+GROUP BY country
+ORDER BY total DESC
+LIMIT 1;
+
+-- Date range
+SELECT MIN(`date`), MAX(`date`)
+FROM layoffs_staging2;
+
+-- Year with the most layoffs
+SELECT YEAR(`date`) AS yr, SUM(total_laid_off) AS total
+FROM layoffs_staging2
+GROUP BY yr
+ORDER BY total DESC
+LIMIT 1;
+
+-- Funding stage with the most layoffs
+SELECT stage, SUM(total_laid_off) AS total
+FROM layoffs_staging2
+GROUP BY stage
+ORDER BY total DESC
+LIMIT 1;
+
+-- Month with the highest layoffs
+SELECT SUBSTRING(`date`, 1, 7) AS `month`, SUM(total_laid_off) AS total
+FROM layoffs_staging2
+GROUP BY `month`
+ORDER BY total DESC
+LIMIT 1;
+
 
